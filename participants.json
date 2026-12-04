@@ -1,0 +1,16 @@
+{
+  "age": {
+    "Description": "Participant age",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "source_id": {
+    "Description": "Anonymized source recording code from base_info.csv"
+  }
+}

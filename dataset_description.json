@@ -1,0 +1,43 @@
+{
+  "Name": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Lin N",
+    "Zheng M",
+    "Li L",
+    "Hu P",
+    "Gao W",
+    "Sun H",
+    "Xu C",
+    "Yuan G",
+    "Liang Z",
+    "Dong Y",
+    "He H",
+    "Cui L",
+    "Lu Q"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.28069568",
+      "URL": "https://doi.org/10.6084/m9.figshare.28069568"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the 1964 Helsinki Declaration and its later amendments or comparable ethical standards. Patients or patients’ parents (for patients under the age of 18) had provided written informed assent for the Collection and Application of Clinical Sample and Medical Data at the time of admission, including publish and public of clinical data without direct identifiable information, as certified and approved by the ethics committee of PUMCH upon their hospital admission (NO. (PMC11805897, Ethics statement)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.28069568",
+    "https://doi.org/10.1038/s41597-025-04572-1"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

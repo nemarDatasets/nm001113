@@ -1,0 +1,19 @@
+{
+  "TaskName": "interictal",
+  "Manufacturer": "Nihon Kohden",
+  "PowerLineFrequency": 50.0,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1237.998,
+  "RecordingType": "continuous",
+  "EEGReference": "A1/A2",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 23,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 2,
+  "EMGChannelCount": 4,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "EEG-1200C"
+}
