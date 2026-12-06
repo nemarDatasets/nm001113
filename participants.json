@@ -11,6 +11,13 @@
     }
   },
   "source_id": {
-    "Description": "Anonymized source recording code from base_info.csv"
+    "Description": "Name of the participant's MAT file in the upstream release (upstream's anonymised recording code, as listed in its base_info.csv)."
+  },
+  "ied_annotated": {
+    "Description": "yes if the upstream annotations of this recording contain at least one interictal epileptiform discharge mark ('!' or '!start'), no otherwise. 52 recordings are 'yes', the number the paper gives for patients with at least one IED; the other 32 are the patients with normal EEG reports.",
+    "Levels": {
+      "yes": "At least one IED annotation",
+      "no": "No IED annotation"
+    }
   }
 }

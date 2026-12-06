@@ -8,12 +8,11 @@ DataFile=sub-05_task-interictal_eeg.eeg
 [Marker Infos]
 ; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
 ;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
-;             <Date (YYYYMMDDhhmmssuuuuuu)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=Stimulus,S  1,339,1,0
-Mk2=Stimulus,S  1,23647,1,0
-Mk3=Stimulus,S  2,49585,1,0
-Mk4=Stimulus,S  1,65050,1,0
-Mk5=Stimulus,S  1,83500,1,0
-Mk6=Stimulus,S  1,594501,1,0
+Mk1=Comment,Sleeping,339,1,0
+Mk2=Comment,Sleeping,23647,1,0
+Mk3=Comment,Waking,49585,1,0
+Mk4=Comment,Sleeping,65050,1,0
+Mk5=Comment,Sleeping,83500,1,0
+Mk6=Comment,Sleeping,594501,1,0

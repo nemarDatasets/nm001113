@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-04T03:18:01+00:00",
-  "dataset_id": "bids",
+  "generated_at": "2026-12-06T08:02:06+00:00",
+  "dataset_id": "nm001113",
   "dataset_title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -38,7 +38,7 @@
     ],
     "modality": "fast_ep",
     "dataset": {
-      "n_events": 12,
+      "n_events": 894,
       "event_types": [
         "Eeg",
         "Stimulus"
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261204T031737Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261206T080107Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "7c95e44074c5db46",
+      "cache_root": "a1093054cb7aaa50",
       "complete": true
     },
-    "generated_at": "2026-12-04T03:17:37+00:00",
-    "invocation_id": "3b3976fc849f49c29a99e7499592edae",
+    "generated_at": "2026-12-06T08:01:07+00:00",
+    "invocation_id": "8631a76f68204ed1b443afab11ef09ff",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00022028014063835144,
-        "overview": 0.000704590231180191,
-        "data_volume": 0.001766800880432129,
-        "study_overview": 9.586899943649769,
-        "sensor3d": 0.00033981725573539734,
-        "events": 0.008473806083202362,
-        "evoked": 5.953013896942139e-06,
-        "decoding": 2.689659595489502e-06,
-        "drop_grid": 4.336237907409668e-06,
-        "encoding": 2.209097146987915e-06,
-        "connectivity": 3.4943222999572754e-06,
-        "config": 0.24146892875432968,
-        "runtime": 0.0001913793385028839
+        "verdict": 0.0003045201301574707,
+        "overview": 0.07100978493690491,
+        "data_volume": 0.001665458083152771,
+        "study_overview": 14.15438997745514,
+        "sensor3d": 0.000317305326461792,
+        "events": 0.019780009984970093,
+        "evoked": 1.1011958122253418e-05,
+        "decoding": 4.783272743225098e-06,
+        "drop_grid": 6.750226020812988e-06,
+        "encoding": 5.8710575103759766e-06,
+        "connectivity": 6.720423698425293e-06,
+        "config": 0.2874363660812378,
+        "runtime": 0.0002284795045852661
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-04T03:17:37+00:00",
+      "recorded_at": "2026-12-06T08:01:07+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 11.596253607422113,
-      "accounted_s": 10.23315080627799,
-      "overhead_s": 1.363102801144123,
+      "total_s": 28.852892443537712,
+      "accounted_s": 28.572413384914398,
+      "overhead_s": 0.2804790586233139,
       "phases": {
-        "events loading (Study.run)": 0.2665768414735794,
-        "events url map": 0.08390745893120766,
-        "figures build": 0.0036921873688697815,
-        "verdict": 0.0005062296986579895,
-        "report + figures": 9.878468088805676
+        "events loading (Study.run)": 8.58608691394329,
+        "events url map": 4.7122049033641815,
+        "figures build": 0.0030230432748794556,
+        "verdict": 0.0004667937755584717,
+        "report + figures": 15.270631730556488
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261204T031737Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261206T080107Z_validation.single.html"
   },
   "failures": []
 }

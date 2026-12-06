@@ -8,22 +8,21 @@ DataFile=sub-46_task-interictal_eeg.eeg
 [Marker Infos]
 ; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
 ;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
-;             <Date (YYYYMMDDhhmmssuuuuuu)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=Stimulus,S  2,272,1,0
-Mk2=Stimulus,S  1,56214,1,0
-Mk3=Stimulus,S  1,129784,1,0
-Mk4=Stimulus,S  1,130868,1,0
-Mk5=Stimulus,S  3,132121,1,0
-Mk6=Stimulus,S  2,144417,1,0
-Mk7=Stimulus,S  2,185062,1,0
-Mk8=Stimulus,S  1,205291,1,0
-Mk9=Stimulus,S  1,271729,1,0
-Mk10=Stimulus,S  1,386650,1,0
-Mk11=Stimulus,S  1,517014,1,0
-Mk12=Stimulus,S  1,559855,1,0
-Mk13=Stimulus,S  1,580072,1,0
-Mk14=Stimulus,S  2,590339,1,0
-Mk15=Stimulus,S  1,591225,1,0
-Mk16=Stimulus,S  2,592077,1,0
+Mk1=Comment,Sleeping,272,1,0
+Mk2=Comment,!,56214,1,0
+Mk3=Comment,!,129784,1,0
+Mk4=Comment,!,130868,1,0
+Mk5=Comment,Waking,132121,1,0
+Mk6=Comment,Sleeping,144417,1,0
+Mk7=Comment,Sleeping,185062,1,0
+Mk8=Comment,!,205291,1,0
+Mk9=Comment,!,271729,1,0
+Mk10=Comment,!,386650,1,0
+Mk11=Comment,!,517014,1,0
+Mk12=Comment,!,559855,1,0
+Mk13=Comment,!,580072,1,0
+Mk14=Comment,Sleeping,590339,1,0
+Mk15=Comment,!,591225,1,0
+Mk16=Comment,Sleeping,592077,1,0

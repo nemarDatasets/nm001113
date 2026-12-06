@@ -1,43 +1,55 @@
 {
   "Name": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
   "Authors": [
-    "Lin N",
-    "Zheng M",
-    "Li L",
-    "Hu P",
-    "Gao W",
-    "Sun H",
-    "Xu C",
-    "Yuan G",
-    "Liang Z",
-    "Dong Y",
-    "He H",
-    "Cui L",
-    "Lu Q"
+    "Nan Lin",
+    "Mengxuan zheng",
+    "Lian Li",
+    "Peng Hu",
+    "Weifang Gao",
+    "Heyang Sun",
+    "Chang Xu",
+    "Gonglin Yuan",
+    "Zi Liang",
+    "Yisu Dong",
+    "Haibo He",
+    "Liying Cui",
+    "Qiang Lu"
   ],
-  "GeneratedBy": [
-    {
-      "Name": "MNE-BIDS",
-      "Version": "0.20.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
-    }
+  "HowToAcknowledge": "Please cite the original data release, Lin N, et al. An EEG dataset for interictal epileptiform discharge with spatial distribution information, figshare, version 2, https://doi.org/10.6084/m9.figshare.28069568.v2, and its paper, Lin N, et al. Scientific Data 12, 229 (2025), https://doi.org/10.1038/s41597-025-04572-1.",
+  "Funding": [
+    "National Key Research and Development Project (grant number: 2022YFC2503800)",
+    "CAMS Innovation Fund for Medical Sciences (CIFMS) (grant number: 2023-I2M-C&T-B-023)",
+    "National High Level Hospital Clinical Research Funding (grant number: 2022-PUMCH-A-168)",
+    "Science and Technology Program of the Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences (grant number: 2024GLLH0452)"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the 1964 Helsinki Declaration and its later amendments or comparable ethical standards. Patients or patients’ parents (for patients under the age of 18) had provided written informed assent for the Collection and Application of Clinical Sample and Medical Data at the time of admission, including publish and public of clinical data without direct identifiable information, as certified and approved by the ethics committee of PUMCH upon their hospital admission (NO. I-22PJ169)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-04572-1",
+    "https://github.com/vepiset/vepiset_dataset"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.28069568",
-      "URL": "https://doi.org/10.6084/m9.figshare.28069568"
+      "DOI": "10.6084/m9.figshare.28069568.v2",
+      "URL": "https://doi.org/10.6084/m9.figshare.28069568.v2",
+      "Version": "2"
     }
   ],
-  "License": "CC-BY-4.0",
-  "Version": "1.0.0",
-  "EthicsApprovals": [
-    "The study was conducted in accordance with the 1964 Helsinki Declaration and its later amendments or comparable ethical standards. Patients or patients’ parents (for patients under the age of 18) had provided written informed assent for the Collection and Application of Clinical Sample and Medical Data at the time of admission, including publish and public of clinical data without direct identifiable information, as certified and approved by the ethics committee of PUMCH upon their hospital admission (NO. (PMC11805897, Ethics statement)"
+  "GeneratedBy": [
+    {
+      "Name": "Upstream preprocessing by the data authors",
+      "Description": "As stated in the paper (Methods, EEG recording): a 0.1-70 Hz filter (SciPy toolbox, Python 3.9) and a 50 Hz notch filter were applied to the EEG data before release. The upstream MAT files hold the filtered signals; no unfiltered version is distributed."
+    },
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Conversion of the upstream MAT arrays to BrainVision files (pybv 0.8.1) with BIDS sidecars; markers, channel table and participants table were afterwards rewritten from the upstream MAT files and base_info.csv (see CHANGES)."
+    }
   ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.28069568",
-    "https://doi.org/10.1038/s41597-025-04572-1"
-  ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.1.0"
 }

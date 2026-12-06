@@ -1,19 +1,31 @@
 {
   "TaskName": "interictal",
   "Manufacturer": "Nihon Kohden",
-  "PowerLineFrequency": 50.0,
+  "PowerLineFrequency": 50,
   "SamplingFrequency": 500.0,
-  "SoftwareFilters": "n/a",
-  "RecordingDuration": 1199.998,
+  "SoftwareFilters": {
+    "Band-pass filter 0.1-70 Hz (SciPy, applied by the data authors to the EEG data, per the paper)": {
+      "highpass cutoff (Hz)": 0.1,
+      "lowpass cutoff (Hz)": 70
+    },
+    "Notch filter 50 Hz (applied by the data authors, per the paper)": {
+      "frequency (Hz)": 50
+    }
+  },
+  "RecordingDuration": 1200.0,
   "RecordingType": "continuous",
-  "EEGReference": "A1/A2",
+  "EEGReference": "n/a",
   "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
+  "EEGPlacementScheme": "10-20 system (19 standard electrodes) plus four supplementary electrodes named PG1, PG2, A1, A2 in the files",
   "EEGChannelCount": 23,
   "EOGChannelCount": 0,
   "ECGChannelCount": 2,
   "EMGChannelCount": 4,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "ManufacturersModelName": "EEG-1200C"
+  "ManufacturersModelName": "EEG-1200C",
+  "TaskDescription": "About 20 minutes of continuous clinical EEG cut by an epilepsy specialist from a long-term (2 hours or more) recording at the Epilepsy Center of Peking Union Medical College Hospital. This is a clinical monitoring excerpt and the paper describes no experimental task: the excerpt covers varied clinical scenarios (resting with eyes closed, resting with eyes open, sleeping, daily activities such as eating and limb movements) and the patient's position was not annotated. It carries expert annotations of interictal epileptiform discharges (IEDs) and of waking and sleeping periods (see events.tsv).",
+  "InstitutionName": "Peking Union Medical College Hospital",
+  "InstitutionalDepartmentName": "Epilepsy Center",
+  "HardwareFilters": "n/a"
 }
