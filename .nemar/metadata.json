@@ -2,13 +2,15 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "Clinical scalp EEG excerpts (about 20 minutes each, 28.24 hours in total) from 84 patients of the Epilepsy Center of Peking Union Medical College Hospital, recorded with a Nihon Kohden EEG-1200C at 500 Hz, with expert annotations of interictal epileptiform discharges, their spatial type and waking or sleeping state. BIDS conversion of figshare version 2 (10.6084/m9.figshare.28069568.v2); the data authors filtered the signals (0.1-70 Hz and 50 Hz notch) before release.",
-  "methods_description": "29 channels per recording (23 EEG-type, 2 ECG, 4 EMG) at 500 Hz, 16 bit. The upstream MAT arrays were converted to BrainVision files in microvolts; markers and events were rebuilt from the upstream annotations and epoch file names. The signals carry the data authors' 0.1-70 Hz band-pass and 50 Hz notch filtering.",
+  "description": "This dataset provides 84 clinical scalp EEG excerpts (about 20 minutes each, 500 Hz) from patients at the Epilepsy Center of Peking Union Medical College Hospital. The recordings are annotated by EEG experts for interictal epileptiform discharges (IEDs), their spatial distribution across five regional types, and wake/sleep state. This BIDS conversion of the figshare release (version 2) includes 29 channels (scalp EEG, ECG, EMG) and was filtered by the original authors (0.1-70 Hz, 50 Hz notch).",
+  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz, 16 bit, using 19 10-20 scalp electrodes, supplementary electrodes, two ECG and four EMG channels. Twenty-minute excerpts were selected by an epilepsy specialist from long clinical recordings and annotated by experts. Data were filtered with a 0.1-70 Hz filter and a 50 Hz notch filter, then converted to BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
     "Nan Lin": {},
-    "Mengxuan zheng": {},
+    "Mengxuan zheng": {
+      "orcid": "0009-0004-7972-6791"
+    },
     "Lian Li": {},
     "Peng Hu": {},
     "Weifang Gao": {},
@@ -31,15 +33,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "interictal epileptiform discharge"
+      "term": "interictal epileptiform discharges"
+    },
+    {
+      "term": "clinical EEG"
+    },
+    {
+      "term": "sleep and wakefulness"
     },
     {
       "term": "spatial distribution"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -64,12 +67,7 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
+      "identifier": "10.6084/m9.figshare.28069568.v1",
       "identifier_type": "DOI",
       "relation_type": "References"
     }
@@ -80,7 +78,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.49 GB (170 files)"
+    "5.49 GB (171 files)"
   ],
   "formats": [
     ".eeg",
@@ -91,5 +89,23 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "2ccead511637c8224c42ce62040aa0cefb80a2c1d7e0fa42b016097d65e3d095"
+  "funding_references": [
+    {
+      "funder_name": "National Key Research and Development Project",
+      "award_number": "2022YFC2503800"
+    },
+    {
+      "funder_name": "CAMS Innovation Fund for Medical Sciences (CIFMS)",
+      "award_number": "2023-I2M-C&T-B-023"
+    },
+    {
+      "funder_name": "National High Level Hospital Clinical Research Funding",
+      "award_number": "2022-PUMCH-A-168"
+    },
+    {
+      "funder_name": "Science and Technology Program of the Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences",
+      "award_number": "2024GLLH0452"
+    }
+  ],
+  "source_hash": "1af7eaa96b1fec82f19afc65cb42243284eba4990684aaf5dc3407c716475bcc"
 }
