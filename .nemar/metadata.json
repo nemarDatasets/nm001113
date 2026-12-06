@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "This dataset provides scalp EEG recordings from 84 patients with interictal epileptiform discharges (IEDs), collected at Peking Union Medical College Hospital, with spatial distribution information for the discharges. It is a BIDS conversion of the original figshare release, intended to support research on IED detection, localization, and epilepsy diagnosis. Recordings were acquired at 500 Hz with a Nihon Kohden EEG-1200C system.",
-  "methods_description": "Interictal EEG was recorded from 84 participants using a Nihon Kohden EEG-1200C device at a sampling rate of 500 Hz. The data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Clinical scalp EEG excerpts (about 20 minutes each, 28.24 hours in total) from 84 patients of the Epilepsy Center of Peking Union Medical College Hospital, recorded with a Nihon Kohden EEG-1200C at 500 Hz, with expert annotations of interictal epileptiform discharges, their spatial type and waking or sleeping state. BIDS conversion of figshare version 2 (10.6084/m9.figshare.28069568.v2); the data authors filtered the signals (0.1-70 Hz and 50 Hz notch) before release.",
+  "methods_description": "29 channels per recording (23 EEG-type, 2 ECG, 4 EMG) at 500 Hz, 16 bit. The upstream MAT arrays were converted to BrainVision files in microvolts; markers and events were rebuilt from the upstream annotations and epoch file names. The signals carry the data authors' 0.1-70 Hz band-pass and 50 Hz notch filtering.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Nan Lin": {},
     "Mengxuan zheng": {},
@@ -74,9 +74,6 @@
       "relation_type": "References"
     }
   ],
-  "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
@@ -94,26 +91,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Clinical scalp EEG excerpts (about 20 minutes each, 28.24 hours in total) from 84 patients of the Epilepsy Center of Peking Union Medical College Hospital, recorded with a Nihon Kohden EEG-1200C at 500 Hz, with expert annotations of interictal epileptiform discharges, their spatial type and waking or sleeping state. BIDS conversion of figshare version 2 (10.6084/m9.figshare.28069568.v2); the data authors filtered the signals (0.1-70 Hz and 50 Hz notch) before release.",
-  "methods_description": "29 channels per recording (23 EEG-type, 2 ECG, 4 EMG) at 500 Hz, 16 bit. The upstream MAT arrays were converted to BrainVision files in microvolts; markers and events were rebuilt from the upstream annotations and epoch file names. The signals carry the data authors' 0.1-70 Hz band-pass and 50 Hz notch filtering.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Epilepsy"
-    },
-    {
-      "term": "interictal epileptiform discharge"
-    },
-    {
-      "term": "spatial distribution"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "64899dec930d36b7717124bfa0dc759e2e854e911ba747a5a73e79e6b73e49ed"
+  "source_hash": "2ccead511637c8224c42ce62040aa0cefb80a2c1d7e0fa42b016097d65e3d095"
 }
