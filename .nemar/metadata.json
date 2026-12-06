@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "This dataset contains 84 twenty-minute clinical scalp EEG excerpts, one per patient, from the Epilepsy Center of Peking Union Medical College Hospital. Expert annotations mark interictal epileptiform discharges (IEDs), their spatial distribution across five regional types, and the wake or sleep state. It is a BIDS conversion of the figshare release, with BrainVision files. The signals were band-pass filtered (0.1-70 Hz) and notch filtered (50 Hz) by the original authors before release.",
-  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz and 16 bit. Each recording has 19 10-20 scalp electrodes, supplementary electrodes, 2 ECG channels and 4 EMG channels. An epilepsy specialist selected a 20-minute excerpt from each long clinical recording, and EEG experts annotated IEDs and consciousness state. The upstream MAT arrays were converted to BrainVision files with MNE-BIDS.",
+  "description": "This dataset contains 84 clinical scalp EEG excerpts of about 20 minutes each, recorded from 84 patients at the Epilepsy Center of Peking Union Medical College Hospital. Experts annotated interictal epileptiform discharges (IEDs), grouped into five types by spatial distribution (generalized, frontal, temporal, centro-parietal, occipital), together with wake/sleep state. This is a BIDS conversion of the figshare release (version 2) with BrainVision files. The signals were filtered by the data authors before release (0.1-70 Hz band-pass, 50 Hz notch).",
+  "methods_description": "EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz and 16 bit, using 19 scalp electrodes of the 10-20 system, four supplementary electrodes, two ECG channels and four EMG channels. An epilepsy specialist selected a 20-minute excerpt from each long clinical EEG (at least 2 hours). Data were collected between March 2023 and March 2024. The authors applied a 0.1-70 Hz filter and a 50 Hz notch filter. The MAT files were converted to BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,21 +28,21 @@
       "term": "EEG"
     },
     {
+      "term": "interictal epileptiform discharge"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "interictal epileptiform discharges"
-    },
-    {
-      "term": "clinical EEG"
-    },
-    {
-      "term": "spatial distribution"
+      "term": "spike detection"
     },
     {
       "term": "sleep and wake state"
+    },
+    {
+      "term": "clinical EEG"
     }
   ],
   "related_identifiers": [
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6a8542fce93989d71b82e43fa11de8abe4ae545b6e04f8bb63829ea623db22b3"
+  "source_hash": "65528ed0435d10742212373240584c1f6e5f743bd3ad04b8209f398bf80f4b66"
 }
