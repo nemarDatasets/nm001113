@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
+  "description": "This dataset provides scalp EEG recordings from 84 patients with interictal epileptiform discharges (IEDs), collected at Peking Union Medical College Hospital, with spatial distribution information for the discharges. It is a BIDS conversion of the original figshare release, intended to support research on IED detection, localization, and epilepsy diagnosis. Recordings were acquired at 500 Hz with a Nihon Kohden EEG-1200C system.",
+  "methods_description": "Interictal EEG was recorded from 84 participants using a Nihon Kohden EEG-1200C device at a sampling rate of 500 Hz. The data were converted to BIDS with MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Lin N": {},
     "Zheng M": {},
@@ -16,6 +21,27 @@
     "Cui L": {},
     "Lu Q": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "interictal epileptiform discharge"
+    },
+    {
+      "term": "spatial distribution"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.28069568",
@@ -48,14 +74,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.49 GB (170 files)"
   ],
@@ -68,26 +91,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset provides scalp EEG recordings from 84 patients with interictal epileptiform discharges (IEDs), annotated with spatial distribution information. Recordings were acquired clinically with a Nihon Kohden EEG-1200C system at 500 Hz. This deposit is a signal-identical BIDS conversion of the original figshare release, intended to support research on automated IED detection and localization.",
-  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C device at a 500 Hz sampling rate during interictal periods. The original release was converted to BIDS using MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Epilepsy"
-    },
-    {
-      "term": "interictal epileptiform discharge"
-    },
-    {
-      "term": "spatial distribution"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "64899dec930d36b7717124bfa0dc759e2e854e911ba747a5a73e79e6b73e49ed"
+  "source_hash": "2ccead511637c8224c42ce62040aa0cefb80a2c1d7e0fa42b016097d65e3d095"
 }
