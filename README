@@ -40,7 +40,7 @@ The paper (Methods, EEG recording) states that "the EEG data were uniformly prep
 
 ## What the conversion did
 
-- The MAT arrays (29 channels, volts, 64-bit) were written as BrainVision files (32-bit float, channel resolution 0.1 microvolt: the stored value times 0.1 is the signal in microvolts), after multiplication by 10^6 from volts to microvolts. For all 84 recordings the converted signals differ from the upstream arrays by at most 0.0014 microvolt (float32 rounding), and the number of samples is identical.
+- The MAT arrays (29 channels, 64-bit) state no unit; their magnitudes (around 1e-4) indicate volts, and after multiplication by 10^6 the median peak-to-peak deflection of the EEG-type channels within 0.1 s of an annotated IED is about 110 microvolts in the 40 recordings checked, the size the paper reports for spikes (16 to 184 microvolts). They were written as BrainVision files (32-bit float, channel resolution 0.1 microvolt: the stored value times 0.1 is the signal in microvolts) after that multiplication. For all 84 recordings the converted signals differ from the upstream arrays by at most 0.0014 microvolt (float32 rounding), and the number of samples is identical.
 - No dates are stored: the `.vmrk` marker files contain no date fields, `scans.tsv` acquisition times are `n/a`, and the creation date in the MAT file header was not carried over. The upstream patient identifiers are the anonymised file names (for example DA001003); they are kept as `source_id` in `participants.tsv`.
 - Task, channel, marker and event files were written for this version from the upstream MAT files (see CHANGES).
 
