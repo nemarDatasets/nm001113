@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "This dataset provides 84 clinical scalp EEG excerpts (about 20 minutes each, 500 Hz) from patients at the Epilepsy Center of Peking Union Medical College Hospital. The recordings are annotated by EEG experts for interictal epileptiform discharges (IEDs), their spatial distribution across five regional types, and wake/sleep state. This BIDS conversion of the figshare release (version 2) includes 29 channels (scalp EEG, ECG, EMG) and was filtered by the original authors (0.1-70 Hz, 50 Hz notch).",
-  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz, 16 bit, using 19 10-20 scalp electrodes, supplementary electrodes, two ECG and four EMG channels. Twenty-minute excerpts were selected by an epilepsy specialist from long clinical recordings and annotated by experts. Data were filtered with a 0.1-70 Hz filter and a 50 Hz notch filter, then converted to BrainVision format with MNE-BIDS.",
+  "description": "A collection of 84 clinical scalp EEG excerpts (about 20 minutes each) from patients at the Epilepsy Center of Peking Union Medical College Hospital, annotated by EEG experts for interictal epileptiform discharges (IEDs), their spatial distribution (five regional types) and wake/sleep state. Recordings include 19 scalp electrodes plus supplementary, ECG and EMG channels sampled at 500 Hz. This BIDS conversion of the figshare release (version 2) is marked as a derivative because the authors applied 0.1-70 Hz and 50 Hz notch filters before release.",
+  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz and 16 bit, with 19 10-20 electrodes, supplementary electrodes, two ECG and four EMG channels. An epilepsy specialist selected 20-minute excerpts from long clinical recordings, and experts annotated IEDs, their regions and the wake/sleep state. Signals were filtered (0.1-70 Hz, 50 Hz notch) by the data authors and converted from MAT to BrainVision with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,13 +36,15 @@
       "term": "interictal epileptiform discharges"
     },
     {
-      "term": "clinical EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "sleep and wakefulness"
+      "term": "clinical EEG annotation"
     },
     {
-      "term": "spatial distribution"
+      "term": "sleep and wake state"
     }
   ],
   "related_identifiers": [
@@ -72,6 +74,24 @@
       "relation_type": "References"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "National Key Research and Development Project",
+      "award_number": "2022YFC2503800"
+    },
+    {
+      "funder_name": "CAMS Innovation Fund for Medical Sciences (CIFMS)",
+      "award_number": "2023-I2M-C&T-B-023"
+    },
+    {
+      "funder_name": "National High Level Hospital Clinical Research Funding",
+      "award_number": "2022-PUMCH-A-168"
+    },
+    {
+      "funder_name": "Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences",
+      "award_number": "2024GLLH0452"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
@@ -87,25 +107,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Key Research and Development Project",
-      "award_number": "2022YFC2503800"
-    },
-    {
-      "funder_name": "CAMS Innovation Fund for Medical Sciences (CIFMS)",
-      "award_number": "2023-I2M-C&T-B-023"
-    },
-    {
-      "funder_name": "National High Level Hospital Clinical Research Funding",
-      "award_number": "2022-PUMCH-A-168"
-    },
-    {
-      "funder_name": "Science and Technology Program of the Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences",
-      "award_number": "2024GLLH0452"
-    }
-  ],
-  "source_hash": "1af7eaa96b1fec82f19afc65cb42243284eba4990684aaf5dc3407c716475bcc"
+  "source_hash": "acfa33f47e9a389cda74894c9f39a383141787ddd2816e2ee668db35859e0f55"
 }
