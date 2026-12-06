@@ -53,7 +53,7 @@ The paper (Methods, EEG recording) states that "the EEG data were uniformly prep
 
 ## Contents
 
-`participants.tsv` and `participants.json`; for each of the 84 participants a `sub-XX/sub-XX_scans.tsv` and, in `sub-XX/eeg/`, the files `sub-XX_task-interictal_eeg.vhdr`, `.eeg`, `.vmrk`, `_eeg.json`, `_channels.tsv`, `_events.tsv` and `_events.json`; `sourcedata/README` (source record metadata); `derivatives/neuralreport/` (an automated signal quality summary, README, JSON and an HTML report, produced with the NeuralReport tool on this version: 84 of 84 recordings loaded, QC passed); `CHANGES`.
+`participants.tsv` and `participants.json`; for each of the 84 participants a `sub-XX/sub-XX_scans.tsv` and, in `sub-XX/eeg/`, the files `sub-XX_task-interictal_eeg.vhdr`, `.eeg`, `.vmrk`, `_eeg.json`, `_channels.tsv`, `_events.tsv` and `_events.json`; `sourcedata/README` (source record metadata); `derivatives/neuralreport/` (an automated signal quality summary, README, JSON and an HTML report, produced with the NeuralReport tool on this version: 84 of 84 recordings loaded, QC passed); `CHANGES`; `.github/workflows/` (the three standard NEMAR GitHub Actions workflows for BIDS validation, version check and pull-request merging).
 
 ## Ethics
 
