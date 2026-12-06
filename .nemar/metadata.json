@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "A collection of 84 clinical scalp EEG excerpts (about 20 minutes each) from patients at the Epilepsy Center of Peking Union Medical College Hospital, annotated by EEG experts for interictal epileptiform discharges (IEDs), their spatial distribution (five regional types) and wake/sleep state. Recordings include 19 scalp electrodes plus supplementary, ECG and EMG channels sampled at 500 Hz. This BIDS conversion of the figshare release (version 2) is marked as a derivative because the authors applied 0.1-70 Hz and 50 Hz notch filters before release.",
-  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz and 16 bit, with 19 10-20 electrodes, supplementary electrodes, two ECG and four EMG channels. An epilepsy specialist selected 20-minute excerpts from long clinical recordings, and experts annotated IEDs, their regions and the wake/sleep state. Signals were filtered (0.1-70 Hz, 50 Hz notch) by the data authors and converted from MAT to BrainVision with MNE-BIDS.",
+  "description": "This dataset contains 84 twenty-minute clinical scalp EEG excerpts, one per patient, from the Epilepsy Center of Peking Union Medical College Hospital. Expert annotations mark interictal epileptiform discharges (IEDs), their spatial distribution across five regional types, and the wake or sleep state. It is a BIDS conversion of the figshare release, with BrainVision files. The signals were band-pass filtered (0.1-70 Hz) and notch filtered (50 Hz) by the original authors before release.",
+  "methods_description": "Clinical scalp EEG was recorded with a Nihon Kohden EEG-1200C at 500 Hz and 16 bit. Each recording has 19 10-20 scalp electrodes, supplementary electrodes, 2 ECG channels and 4 EMG channels. An epilepsy specialist selected a 20-minute excerpt from each long clinical recording, and EEG experts annotated IEDs and consciousness state. The upstream MAT arrays were converted to BrainVision files with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,12 +36,10 @@
       "term": "interictal epileptiform discharges"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "clinical EEG"
     },
     {
-      "term": "clinical EEG annotation"
+      "term": "spatial distribution"
     },
     {
       "term": "sleep and wake state"
@@ -67,11 +65,6 @@
       "identifier": "https://nemar.org/dataset/nm001113",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.6084/m9.figshare.28069568.v1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -88,7 +81,7 @@
       "award_number": "2022-PUMCH-A-168"
     },
     {
-      "funder_name": "Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences",
+      "funder_name": "Science and Technology Program of the Joint Fund of Scientific Research for the Public Hospitals of Inner Mongolia Academy of Medical Sciences",
       "award_number": "2024GLLH0452"
     }
   ],
@@ -110,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "acfa33f47e9a389cda74894c9f39a383141787ddd2816e2ee668db35859e0f55"
+  "source_hash": "6a8542fce93989d71b82e43fa11de8abe4ae545b6e04f8bb63829ea623db22b3"
 }
