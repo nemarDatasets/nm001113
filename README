@@ -1,5 +1,7 @@
 # An EEG dataset for interictal epileptiform discharge with spatial distribution information
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 This is a BIDS conversion of 84 clinical scalp EEG excerpts from 84 patients of the Epilepsy Center of Peking Union Medical College Hospital (PUMCH), annotated by EEG experts with interictal epileptiform discharges (IEDs), their spatial distribution and waking or sleeping state. It is marked `DatasetType: derivative` because the data authors filtered the signals before release (a 0.1-70 Hz filter and a 50 Hz notch filter, see "Processing already in the source signals"); no unfiltered version is distributed.
