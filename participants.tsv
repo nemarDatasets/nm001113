@@ -1,85 +1,85 @@
-participant_id	age	sex	source_id	ied_annotated
-sub-01	40	M	DA001003	no
-sub-02	52	M	DA001005	no
-sub-03	11	F	DA001006	no
-sub-04	38	M	DA001007	no
-sub-05	16	M	DA001008	no
-sub-06	7	M	DA001009	no
-sub-07	44	M	DA00100A	no
-sub-08	39	M	DA00100B	no
-sub-09	58	F	DA00100C	no
-sub-10	73	M	DA00100D	no
-sub-11	32	M	DA00100E	no
-sub-12	30	M	DA00100F	no
-sub-13	42	F	DA00100G	no
-sub-14	15	M	DA00100H	no
-sub-15	27	M	DA00100I	no
-sub-16	23	M	DA00100K	no
-sub-17	15	F	DA00100L	no
-sub-18	10	M	DA00100M	no
-sub-19	47	M	DA00100N	no
-sub-20	8	M	DA00100O	no
-sub-21	35	F	DA00100P	no
-sub-22	26	M	DA00100Q	no
-sub-23	29	F	DA00100R	yes
-sub-24	20	F	DA00100S	yes
-sub-25	22	M	DA00100T	yes
-sub-26	23	M	DA00100U	yes
-sub-27	22	M	DA00100V	yes
-sub-28	16	M	DA00100W	yes
-sub-29	9	F	DA00100X	yes
-sub-30	13	F	DA00100Y	yes
-sub-31	27	M	DA00100Z	yes
-sub-32	25	F	DA001010	yes
-sub-33	30	M	DA00102Q	yes
-sub-34	38	M	DA00102R	yes
-sub-35	10	M	DA00102S	yes
-sub-36	12	M	DA00102T	yes
-sub-37	15	M	DA00102U	yes
-sub-38	53	F	DA00102V	yes
-sub-39	n/a	F	DA00102W	yes
-sub-40	5	M	DA00102X	yes
-sub-41	34	F	DA00102Y	yes
-sub-42	11	F	DA001030	yes
-sub-43	46	M	DA001031	yes
-sub-44	49	M	DA001032	yes
-sub-45	16	M	DA001033	yes
-sub-46	27	F	DA001034	yes
-sub-47	33	M	DA001035	yes
-sub-48	10	M	DA001036	yes
-sub-49	25	M	DA001037	yes
-sub-50	34	M	DA001038	yes
-sub-51	18	F	DA001039	yes
-sub-52	5	M	DA00103A	yes
-sub-53	11	F	DA00103B	yes
-sub-54	20	F	DA00103C	yes
-sub-55	38	M	DA00103D	yes
-sub-56	16	M	DA00103E	yes
-sub-57	20	M	DA00103F	yes
-sub-58	18	M	DA00103G	yes
-sub-59	17	F	DA00103H	yes
-sub-60	54	F	DA00103I	yes
-sub-61	32	M	DA00103J	yes
-sub-62	33	F	DA00103K	yes
-sub-63	72	M	DA00103L	yes
-sub-64	25	M	DA00103M	yes
-sub-65	14	M	DA00103N	yes
-sub-66	11	M	DA00103O	yes
-sub-67	36	F	DA00103P	yes
-sub-68	10	F	DA00103Q	yes
-sub-69	22	M	DA00103R	yes
-sub-70	28	F	DA00103S	yes
-sub-71	12	M	DA00103T	yes
-sub-72	28	M	DA00103U	yes
-sub-73	18	M	DA00103V	yes
-sub-74	18	M	DC113049	yes
-sub-75	22	F	DC11304C	no
-sub-76	36	M	DC11304D	no
-sub-77	32	M	DC11304E	no
-sub-78	30	F	DC11304F	no
-sub-79	30	M	DC11304G	no
-sub-80	12	M	DC11304H	no
-sub-81	15	M	DC11304I	no
-sub-82	52	F	DC11304J	no
-sub-83	13	M	DC11304K	no
-sub-84	65	M	DC11304L	no
+participant_id	age	sex	ied_annotated
+sub-01	40	M	no
+sub-02	52	M	no
+sub-03	11	F	no
+sub-04	38	M	no
+sub-05	16	M	no
+sub-06	7	M	no
+sub-07	44	M	no
+sub-08	39	M	no
+sub-09	58	F	no
+sub-10	73	M	no
+sub-11	32	M	no
+sub-12	30	M	no
+sub-13	42	F	no
+sub-14	15	M	no
+sub-15	27	M	no
+sub-16	23	M	no
+sub-17	15	F	no
+sub-18	10	M	no
+sub-19	47	M	no
+sub-20	8	M	no
+sub-21	35	F	no
+sub-22	26	M	no
+sub-23	29	F	yes
+sub-24	20	F	yes
+sub-25	22	M	yes
+sub-26	23	M	yes
+sub-27	22	M	yes
+sub-28	16	M	yes
+sub-29	9	F	yes
+sub-30	13	F	yes
+sub-31	27	M	yes
+sub-32	25	F	yes
+sub-33	30	M	yes
+sub-34	38	M	yes
+sub-35	10	M	yes
+sub-36	12	M	yes
+sub-37	15	M	yes
+sub-38	53	F	yes
+sub-39	n/a	F	yes
+sub-40	5	M	yes
+sub-41	34	F	yes
+sub-42	11	F	yes
+sub-43	46	M	yes
+sub-44	49	M	yes
+sub-45	16	M	yes
+sub-46	27	F	yes
+sub-47	33	M	yes
+sub-48	10	M	yes
+sub-49	25	M	yes
+sub-50	34	M	yes
+sub-51	18	F	yes
+sub-52	5	M	yes
+sub-53	11	F	yes
+sub-54	20	F	yes
+sub-55	38	M	yes
+sub-56	16	M	yes
+sub-57	20	M	yes
+sub-58	18	M	yes
+sub-59	17	F	yes
+sub-60	54	F	yes
+sub-61	32	M	yes
+sub-62	33	F	yes
+sub-63	72	M	yes
+sub-64	25	M	yes
+sub-65	14	M	yes
+sub-66	11	M	yes
+sub-67	36	F	yes
+sub-68	10	F	yes
+sub-69	22	M	yes
+sub-70	28	F	yes
+sub-71	12	M	yes
+sub-72	28	M	yes
+sub-73	18	M	yes
+sub-74	18	M	yes
+sub-75	22	F	no
+sub-76	36	M	no
+sub-77	32	M	no
+sub-78	30	F	no
+sub-79	30	M	no
+sub-80	12	M	no
+sub-81	15	M	no
+sub-82	52	F	no
+sub-83	13	M	no
+sub-84	65	M	no

@@ -1,6 +1,6 @@
 {
   "onset": {
-    "Description": "Onset of the annotation in seconds from the first sample of the recording (the 'events' time stamp stored with the upstream MAT file).",
+    "Description": "Seconds from the first sample, from the MAT annotation time or the start sample encoded in the NPY filename.",
     "Units": "s"
   },
   "duration": {
@@ -8,14 +8,14 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Annotation text exactly as stored in the upstream MAT file (rows with duration 0 and the levels !, !start, !end, Waking, Sleeping), or, for rows with a duration, the name of the upstream folder that holds the 4-second epoch cut from this recording at that position (levels ending in -IED or Non-IED; the upstream NPY file name gives the start and end sample).",
+    "Description": "The MAT annotations mark discharges (!, !start, !end) and states (Waking, Sleeping). Epoch labels ending in -IED come from the corresponding upstream NPY folder. State and epoch rows can overlap.",
     "Levels": {
       "!": "Interictal epileptiform discharge (IED) occurs at this moment (upstream README: '!' means that discharge occurs at this moment).",
       "!start": "Start of a continuous or periodic (more than 1 Hz) run of discharges (upstream: the start time of continuous discharge).",
       "!end": "End of a continuous or periodic run of discharges (upstream: the end time of continuous discharge).",
       "Waking": "The patient is awake from this annotation until the next Waking or Sleeping annotation (upstream: during the period between the current label and the next label the patient is in an awakened state).",
       "Sleeping": "The patient is asleep from this annotation until the next Waking or Sleeping annotation (upstream: during the period between the current label and the next label the patient remains in a sleeping state).",
-      "Generalized-IED": "4-second epoch that the data authors placed in the upstream folder Generalized-IED (epoch contains a generalized IED, category 1).",
+      "Generalized-IED": "Epoch in the upstream folder Generalized-IED (generalized IED, category 1).",
       "Frontal-IED": "Epoch in the upstream folder Frontal-IED (frontal IED, category 2).",
       "Temporal-IED": "Epoch in the upstream folder Temporal-IED (temporal IED, category 3).",
       "Centro-Parietal-IED": "Epoch in the upstream folder Centro-Parietal-IED (centro-parietal IED, category 4).",

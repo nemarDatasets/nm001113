@@ -1,4 +1,9 @@
-1.1.0 2026-12-06
+1.1.1	2026-12-26
+  - Removed upstream participant codes from the participant table, dictionary and README. Documented participant_id.
+  - Updated the README inventory and Figshare version 2 citation. Clarified event timing and the distinction between state annotations and epochs.
+  - Regenerated NeuralReport and stored the HTML report directly in Git. The BrainVision recordings and markers are unchanged.
+
+1.1.0	2026-12-06
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Curated release of the 2026-12-04 conversion; the data themselves are unchanged (all 84 recordings re-checked against the upstream MAT files of figshare version 2, maximum difference 0.0014 microvolt).
   - SourceDatasets now pins the versioned DOI https://doi.org/10.6084/m9.figshare.28069568.v2 (figshare version 2, published 2025-04-12); the README, ReferencesAndLinks and HowToAcknowledge agree with it.
@@ -6,13 +11,13 @@
   - EthicsApprovals is now the complete sentence pair of the paper's Methods section (it ended at "(NO." before) with the approval number I-22PJ169, and the trailing source note was removed from it.
   - events.tsv and the .vmrk marker files were rebuilt from the upstream MAT annotations (!, !start, !end, Waking, Sleeping, 4,035 in total) with the texts as stored upstream, replacing running numbers that were assigned during conversion, and now also list the 25,449 upstream 4-second epochs with their folder names (five IED spatial types and Non-IED). events.json describes only these documented kinds.
   - channels.tsv: 29 channels typed EEG (23), ECG (2) and EMG (4) in microvolts with descriptions; the filter cut-offs that were the Nyquist default were replaced.
-  - participants.tsv gained the column ied_annotated; participants.json describes source_id and the new column.
+  - participants.tsv gained the column ied_annotated; participants.json described the upstream file labels and the new column.
   - Removed the electrode position, coordinate system and electrode sidecar files (identical template positions that were not measured and are not part of the upstream release).
   - events.json now describes the rebuilt events.tsv (columns onset, duration, trial_type, sample and the documented annotation texts); this replaces the 1.0.1 events.json described below, whose `value` column and code levels no longer exist (the file code/events_code_table.json named there is not part of the tree).
   - Added the standard NEMAR GitHub Actions workflows (.github/workflows) so that the BIDS validation check runs on this repository.
   - Authors now follow the upstream record's creator names; README rewritten; sourcedata/README updated; derivatives/neuralreport regenerated for this version.
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 206 entries are "not documented upstream") (enrich_events).
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
