@@ -13,11 +13,11 @@
   - channels.tsv: 29 channels typed EEG (23), ECG (2) and EMG (4) in microvolts with descriptions; the filter cut-offs that were the Nyquist default were replaced.
   - participants.tsv gained the column ied_annotated; participants.json described the upstream file labels and the new column.
   - Removed the electrode position, coordinate system and electrode sidecar files (identical template positions that were not measured and are not part of the upstream release).
-  - events.json now describes the rebuilt events.tsv (columns onset, duration, trial_type, sample and the documented annotation texts); this replaces the 1.0.1 events.json described below, whose `value` column and code levels no longer exist (the file code/events_code_table.json named there is not part of the tree).
+  - events.json now describes the rebuilt events.tsv (columns onset, duration, trial_type, sample and the documented annotation texts); this replaces the 1.0.1 events.json described below, whose `value` column and code levels no longer exist (the file the event code table (removed) named there is not part of the tree).
   - Added the standard NEMAR GitHub Actions workflows (.github/workflows) so that the BIDS validation check runs on this repository.
-  - Authors now follow the upstream record's creator names; README rewritten; sourcedata/README updated; derivatives/neuralreport regenerated for this version.
+  - Authors now follow the upstream record's creator names; README rewritten; the source documentation (removed) updated; derivatives/neuralreport regenerated for this version.
 1.0.1	2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 206 entries are "not documented upstream") (enrich_events).
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in the event code table (removed) (0 of 206 entries are "not documented upstream") (enrich_events).
 
 1.0.0	2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
