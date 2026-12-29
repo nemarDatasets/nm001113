@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An EEG dataset for interictal epileptiform discharge with spatial distribution information",
-  "description": "A collection of 84 continuous clinical scalp EEG recordings from 84 patients at Peking Union Medical College Hospital, annotated by EEG experts for interictal epileptiform discharges (IEDs) with spatial classes (generalized, frontal, temporal, centro-parietal, occipital) and for wakefulness and sleep. This BIDS derivative converts the upstream figshare release (version 2) to BrainVision format with event tables, and incorporates corrected annotations.",
-  "methods_description": "Signals were acquired with a Nihon Kohden EEG-1200C at 500 Hz and 16-bit resolution, with a 0.1-70 Hz filter and a 50 Hz notch filter. Each participant contributed one excerpt of roughly 20 minutes selected by an epilepsy specialist from at least two hours of clinical monitoring. Each recording has 29 channels: 23 EEG, 2 ECG and 4 deltoid EMG. Annotations were made by EEG experts.",
+  "description": "This dataset contains 84 continuous clinical scalp EEG excerpts from 84 patients at Peking Union Medical College Hospital, annotated by EEG experts for interictal epileptiform discharges (IEDs) and for wakefulness and sleep periods. Epochs are labelled as IED or non-IED, and IED epochs carry five spatial classes (generalized, frontal, temporal, centro-parietal, occipital). It is a BIDS derivative of the original figshare release, converted to BrainVision format with event tables.",
+  "methods_description": "Signals were acquired with a Nihon Kohden EEG-1200C at 500 Hz and 16-bit resolution. They were filtered at 0.1-70 Hz with a 50 Hz notch filter. Each recording has 29 channels: 23 EEG, 2 ECG and 4 deltoid EMG. Each participant contributed one excerpt of about 20 minutes, selected by an epilepsy specialist from at least two hours of clinical monitoring. The upstream MAT arrays were converted with MNE-BIDS to BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,10 +36,10 @@
       "term": "interictal epileptiform discharges"
     },
     {
-      "term": "clinical scalp EEG"
+      "term": "spike detection"
     },
     {
-      "term": "spatial distribution"
+      "term": "clinical scalp EEG"
     },
     {
       "term": "sleep and wakefulness"
@@ -91,7 +91,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.49 GB (171 files)"
+    "5.49 GB (169 files)"
   ],
   "formats": [
     ".eeg",
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7ed5d79f557aa62c1a1874faaff688055d5f80b2e6dece7f30f74696dfe782f1"
+  "source_hash": "d267a849d2463add34c5365bab674791127d239dd124beaa2b39b84ee6ea4c37"
 }
