@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001113-blue)](https://doi.org/10.82901/nemar.nm001113)
+
 # An EEG dataset for interictal epileptiform discharge with spatial distribution information
 
 This BIDS derivative contains 84 continuous clinical scalp EEG recordings from 84 patients at Peking Union Medical College Hospital (PUMCH). The authors filtered the signals before release. EEG experts annotated interictal epileptiform discharges (IEDs) and periods of wakefulness and sleep.
