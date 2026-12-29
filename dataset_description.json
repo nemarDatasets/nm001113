@@ -51,5 +51,6 @@
       "Description": "Conversion of the upstream MAT arrays to BrainVision files (pybv 0.8.1) with BIDS sidecars; markers, channel table and participants table were afterwards rewritten from the upstream MAT files and base_info.csv (see CHANGES)."
     }
   ],
-  "Version": "1.1.1"
+  "Version": "1.1.1",
+  "DatasetDOI": "10.82901/nemar.nm001113"
 }
